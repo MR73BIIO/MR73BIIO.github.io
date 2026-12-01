@@ -2333,7 +2333,7 @@
    "follows": null,
    "resolution": null,
    "closes": null,
-   "status": "open",
+   "status": "closed",
    "pub": [],
    "i18n": {
     "pl": {
@@ -2343,6 +2343,35 @@
     "de": {
      "question": "Runde 16, dieselbe Engine wie in Runde 15: Läuft sie wieder die ganze Runde ohne jede manuelle Eingabe?",
      "fact": "Versiegelt am 2026-11-27 14:00, 4 Stunden vor dem ersten Spiel. Schiedsrichter 9 von 9, Kartenmarkt (Superbet über Quoten-API) für 8 von 9 Spielen. Das Modell erwartet im Schnitt 3.53 Karten pro Spiel. Keine Codeänderung seit Runde 15."
+    }
+   }
+  },
+  {
+   "n": 83,
+   "date": "2026-12-01T07:14:59+01:00",
+   "kind": "life",
+   "plane": "en-sport",
+   "question": "Round 16, same engine as Round 15: does it run the whole round with zero manual input again?",
+   "verdict": "CONFIRMED",
+   "score": "7/7",
+   "public": true,
+   "fact": "7 of 7 conditions met, second round in a row with no intervention. Same code as Round 15 (file hashes unchanged). Prediction sealed 4 hours before the first match and published here before kick-off; referees 9/9, cards market 8/9 at the seal, closing odds 9/9, all 9 matches settled from the API, verdict committed by the engine on Monday evening. No errors in the log. First round where the cards model beat both baselines: MAE model 1.19, constant 1.30, opening market 1.38; log-loss model 0.67, closing market 0.70. One round is not evidence: 1.19 is below what pure chance allows even for a perfect model (about 1.4). Fouls MAE: full model 3.64, referee alone 4.21, constant 4.29.",
+   "link": "https://github.com/MR73BIIO/ekstraklasa-model",
+   "sha_pred": "sha256:e3a8ecfdcf0294dce48cf3ecfd6cfebda78a12b5b7687d90eb1b1d168dd342ec",
+   "sha_outcome": "sha256:6dd0752c06f711fefb130475f8e531d27bb5daad3053e43130b878876319b340",
+   "follows": null,
+   "resolution": null,
+   "closes": 82,
+   "status": "closed",
+   "pub": [],
+   "i18n": {
+    "pl": {
+     "question": "16. kolejka, ten sam silnik co w 15.: czy znów przejdzie całą kolejkę bez żadnego ręcznego wejścia?",
+     "fact": "Spełnione 7 z 7 warunków, druga kolejka z rzędu bez interwencji. Ten sam kod co w 15. kolejce (sumy plików bez zmian). Predykcja zapieczętowana 4 godziny przed pierwszym meczem i opublikowana tutaj przed gwizdkiem; sędziowie 9/9, rynek kartek 8/9 przy pieczęci, kursy zamknięcia 9/9, wszystkie 9 meczów rozliczone z API, werdykt zacommitowany przez silnik w poniedziałek wieczorem. Zero błędów w logu. Pierwsza kolejka, w której model kartek pokonał oba punkty odniesienia: MAE model 1.19, stała 1.30, rynek otwarcia 1.38; log-loss model 0.67, rynek zamknięcia 0.70. Jedna kolejka to nie dowód: 1.19 to mniej, niż sam przypadek pozwala nawet idealnemu modelowi (ok. 1.4). Faule MAE: pełny model 3.64, sam sędzia 4.21, stała 4.29."
+    },
+    "de": {
+     "question": "Runde 16, dieselbe Engine wie in Runde 15: Läuft sie wieder die ganze Runde ohne jede manuelle Eingabe?",
+     "fact": "7 von 7 Bedingungen erfüllt, die zweite Runde in Folge ohne Eingriff. Derselbe Code wie in Runde 15 (Datei-Hashes unverändert). Prognose 4 Stunden vor dem ersten Spiel versiegelt und hier vor dem Anpfiff veröffentlicht; Schiedsrichter 9/9, Kartenmarkt 8/9 bei der Versiegelung, Schlussquoten 9/9, alle 9 Spiele aus der API abgerechnet, Urteil am Montagabend von der Engine committet. Keine Fehler im Log. Erste Runde, in der das Kartenmodell beide Vergleichswerte geschlagen hat: MAE Modell 1.19, Konstante 1.30, Eröffnungsmarkt 1.38; Log-Loss Modell 0.67, Schlussmarkt 0.70. Eine Runde ist kein Beweis: 1.19 liegt unter dem, was der Zufall selbst einem perfekten Modell erlaubt (ca. 1.4). Fouls MAE: volles Modell 3.64, nur Schiedsrichter 4.21, Konstante 4.29."
     }
    }
   }
