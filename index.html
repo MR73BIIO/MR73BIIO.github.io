@@ -210,6 +210,16 @@
   .proj.soon{border:1px dashed var(--border);border-left:1px dashed var(--border);background:transparent;color:var(--muted);justify-content:center;text-align:center;font-family:var(--mono);font-size:13px;letter-spacing:.06em}
   .proj.soon:hover{transform:none;box-shadow:none;border-color:var(--border)}
   @media (max-width:860px){.proj.main{grid-column:auto}.proj{flex-wrap:wrap}.proj .pbtn{width:100%;text-align:center}}
+  .hubbaner{padding:22px 0 0}
+  .hubbaner figure{margin:0;border:1px solid #3a2f12;border-radius:16px;overflow:hidden;background:#0a0c0f;box-shadow:0 24px 60px rgba(0,0,0,.45)}
+  .hubbaner svg{display:block;width:100%;height:auto}
+  .hb-flow{stroke-dasharray:60 940;animation:hbflow 3.2s linear infinite}
+  @keyframes hbflow{from{stroke-dashoffset:1000}to{stroke-dashoffset:0}}
+  .hb-spark{animation:hbspark 2.4s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+  @keyframes hbspark{0%,100%{opacity:.75;transform:scale(1)}50%{opacity:1;transform:scale(1.35)}}
+  .hb-win{animation:hbwin 4s ease-in-out infinite}
+  @keyframes hbwin{0%,100%{opacity:.85}50%{opacity:1}}
+  @media (prefers-reduced-motion:reduce){.hb-flow{animation:none;opacity:0}.hb-spark,.hb-win{animation:none}}
 </style>
 <script data-goatcounter="https://mr73biio.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>
@@ -232,6 +242,50 @@
   </div>
 </header>
 <main>
+  <section class="hubbaner" aria-label="MR73BIIO · Linia nad działką">
+    <div class="wrap">
+      <figure>
+<svg viewBox="0 0 1684 520" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" role="img" aria-label="Dwie dłonie, między nimi iskra, która przechodzi w przewód linii średniego napięcia biegnący nad domem i działką">
+  <defs>
+    <linearGradient id="hb-ext" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d0f12"/><stop offset="1" stop-color="#07080a"/></linearGradient>
+    <linearGradient id="hb-seam" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0d0f12" stop-opacity="0"/><stop offset="1" stop-color="#0d0f12"/></linearGradient>
+    <radialGradient id="hb-glowbg" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#F2C94C" stop-opacity=".22"/><stop offset="1" stop-color="#F2C94C" stop-opacity="0"/></radialGradient>
+    <filter id="hb-glow" x="-20%" y="-200%" width="140%" height="500%"><feGaussianBlur stdDeviation="3.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect x="1080" y="0" width="604" height="520" fill="url(#hb-ext)"/>
+  <image href="hub_baner_001.jpg" xlink:href="hub_baner_001.jpg" x="0" y="0" width="1124" height="520" preserveAspectRatio="none"/>
+  <rect x="1010" y="0" width="114" height="520" fill="url(#hb-seam)"/>
+  <ellipse cx="1450" cy="300" rx="300" ry="190" fill="url(#hb-glowbg)"/>
+  <!-- ziemia i działka -->
+  <path d="M1120 468 H1684" stroke="#3a2f12" stroke-width="2"/>
+  <path d="M1318 470 L1590 456 L1640 500 L1296 512 Z" fill="#D29922" fill-opacity=".08" stroke="#D29922" stroke-width="2" stroke-dasharray="7 6" stroke-linejoin="round"/>
+  <!-- słupy SN -->
+  <g stroke="#9c7a2a" stroke-linecap="round">
+    <path d="M1250 468 V226" stroke-width="7"/><path d="M1226 238 H1274" stroke-width="5"/>
+    <path d="M1650 468 V226" stroke-width="7"/><path d="M1626 238 H1674" stroke-width="5"/>
+  </g>
+  <!-- dom -->
+  <g fill="#14171c" stroke="#D29922" stroke-width="2.2" stroke-linejoin="round">
+    <path d="M1392 470 V394 L1446 352 L1500 394 V470 Z"/>
+    <path d="M1380 400 L1446 346 L1512 400" fill="none" stroke-width="3"/>
+  </g>
+  <rect class="hb-win" x="1414" y="408" width="20" height="20" fill="#F2C94C" opacity=".9"/>
+  <rect class="hb-win" x="1458" y="408" width="20" height="20" fill="#F2C94C" opacity=".9" style="animation-delay:1.3s"/>
+  <rect x="1436" y="440" width="20" height="30" fill="#2a2414"/>
+  <!-- przewód: od iskry przez cyfrową dłoń, dalej przęsło nad domem -->
+  <g filter="url(#hb-glow)" fill="none" stroke-linecap="round">
+    <path d="M592 237 L1250 237 Q1450 298 1650 237 L1684 237" stroke="#F2C94C" stroke-width="2.6" opacity=".95"/>
+    <path class="hb-flow" pathLength="1000" d="M592 237 L1250 237 Q1450 298 1650 237 L1684 237" stroke="#FFF3C4" stroke-width="4"/>
+  </g>
+  <circle class="hb-spark" cx="582" cy="237" r="7" fill="#FFF3C4" filter="url(#hb-glow)"/>
+  <circle cx="1250" cy="237" r="4" fill="#F2C94C"/><circle cx="1650" cy="237" r="4" fill="#F2C94C"/>
+  <text x="1450" y="120" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-weight="800" font-size="40" fill="#F2C94C">Linia nad działką</text>
+  <text x="1450" y="158" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="17" letter-spacing="3" fill="#c9a24a">DANE PUBLICZNE · DLA CZŁOWIEKA</text>
+</svg>
+      </figure>
+    </div>
+  </section>
+
   <section class="projects" id="projekty" aria-label="Projekty">
     <div class="wrap">
       <p class="kicker" data-i18n="k_proj">Moje projekty</p>
